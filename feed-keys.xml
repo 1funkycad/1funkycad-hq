@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Keys to the House: How to House Sit</title>
+<link>https://1funkycad.github.io/#keys</link>
+<language>en-ca</language>
+<description>How do you live in other people's homes, care for their pets, and earn five-star reviews doing it? Gideon Funk has completed 72 house and pet sits since 2023, with 63 verified five-star reviews. Maya and Dev turn that experience into a practical guide: applications that get chosen, video calls, welcome guides, pet routines, homeowner updates, gap-filling, and leaving every home impeccable. A 1FunkyCAD production.</description>
+<itunes:author>Gideon Funk</itunes:author>
+<itunes:image href="https://1funkycad.github.io/img/cover-keys-to-the-house.jpg"/>
+<itunes:category text="Education"/>
+<itunes:explicit>false</itunes:explicit>
+<item>
+<title>Start Here: How House Sitting Actually Works</title>
+<description>The whole picture in nine minutes: what house sitting is, how the exchange works, and the road from first application to five-star reviews.</description>
+<enclosure url="https://1funkycad.github.io/audio/start-here-how-house-sitting-actually-works.mp3" length="8752868" type="audio/mpeg"/>
+<guid isPermaLink="false">keys-ep1-start-here</guid>
+<pubDate>Wed, 16 Dec 2026 18:45:18 +0000</pubDate>
+<itunes:duration>9:05</itunes:duration>
+</item>
+</channel>
+</rss>

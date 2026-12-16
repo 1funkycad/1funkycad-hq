@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Tales of the Other Side of the Leash</title>
+<link>https://1funkycad.github.io/#tales</link>
+<language>en-ca</language>
+<description>Every house sit has two sides. Gideon Funk has completed 72 house and pet sits across Canada and beyond — and in this show, the pets get the microphone. Cats who own the couch, dogs with release words, and the occasional fish explain their routines, their rules, and exactly how the sitter is doing. A 1FunkyCAD production.</description>
+<itunes:author>Gideon Funk</itunes:author>
+<itunes:image href="https://1funkycad.github.io/img/cover-tales-of-the-other-side-of-the-leash.jpg"/>
+<itunes:category text="Comedy"/>
+<itunes:explicit>false</itunes:explicit>
+<item>
+<title>Lucy Has the Release Word</title>
+<description>Lucy, a chocolate Labrador in Victoria, explains her routine, her rules, and the one word that means dinner is served.</description>
+<enclosure url="https://1funkycad.github.io/audio/lucy-has-the-release-word.mp3" length="7504868" type="audio/mpeg"/>
+<guid isPermaLink="false">tales-ep1-lucy-release-word</guid>
+<pubDate>Wed, 16 Dec 2026 18:45:18 +0000</pubDate>
+<itunes:duration>7:47</itunes:duration>
+</item>
+</channel>
+</rss>
